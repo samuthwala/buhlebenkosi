@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Buhle ❤️</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Dancing+Script:wght@400;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Playfair Display', serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 99%, #fad0c4 100%);
+            color: #333;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .hearts {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+        
+        .heart {
+            position: absolute;
+            font-size: 30px;
+            color: #ff4d94;
+            animation: float 8s linear infinite;
+            opacity: 0.7;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); }
+            100% { transform: translateY(-100vh) rotate(360deg); }
+        }
+        
+        header {
+            margin-top: 40px;
+            z-index: 2;
+            position: relative;
+        }
+        
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4.5rem;
+            color: #c8102e;
+            margin-bottom: 10px;
+            text-shadow: 0 4px 15px rgba(200, 16, 46, 0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.6rem;
+            color: #5c2a2a;
+            margin-bottom: 40px;
+        }
+        
+        .question-card {
+            background: white;
+            border-radius: 25px;
+            padding: 50px 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            margin: 40px auto;
+            max-width: 600px;
+            z-index: 2;
+            position: relative;
+        }
+        
+        .question {
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #c8102e;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 18px 45px;
+            margin: 15px;
+            font-size: 1.4rem;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: all 0.4s;
+            font-weight: bold;
+            cursor: pointer;
+            border: none;
+        }
+        
+        .yes-btn {
+            background: #c8102e;
+            color: white;
+        }
+        
+        .no-btn {
+            background: #ddd;
+            color: #333;
+        }
+        
+        .yes-btn:hover {
+            background: #ff3366;
+            transform: scale(1.1);
+        }
+        
+        .message {
+            display: none;
+            background: white;
+            border-radius: 25px;
+            padding: 50px 40px;
+            margin: 40px auto;
+            max-width: 700px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            text-align: left;
+            line-height: 1.8;
+            font-size: 1.35rem;
+            color: #3d2b2b;
+        }
+        
+        .message.show {
+            display: block;
+            animation: fadeIn 1.5s;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: #c8102e;
+            margin-top: 40px;
+            text-align: right;
+        }
+        
+        .timeline {
+            margin: 40px 0;
+            padding: 20px;
+            background: rgba(255,255,255,0.7);
+            border-radius: 20px;
+        }
+        
+        footer {
+            margin-top: 60px;
+            padding: 20px;
+            font-size: 1.1rem;
+            color: #5c2a2a;
+        }
+    </style>
+</head>
+<body>
+    <div class="hearts" id="hearts"></div>
+    
+    <div class="container">
+        <header>
+            <h1>Buhle ❤️</h1>
+            <p class="subtitle">My love, my peace, my everything</p>
+        </header>
+        
+        <div class="question-card">
+            <p class="question">Buhle, are you still in love with Samu?</p>
+            <button class="btn yes-btn" onclick="showMessage()">YES, forever ❤️</button>
+            <button class="btn no-btn" onclick="noClick()">No...</button>
+        </div>
+        
+        <div id="romanticMessage" class="message">
+            <h2 style="text-align:center; color:#c8102e; margin-bottom:30px; font-size:2.2rem;">Happy Birthday, My Beautiful Buhle</h2>
+            
+            <p>From the moment I met you in 2022, something in my heart knew you were special. You walked into my life and slowly became the best part of every single day.</p>
+            
+            <p>By 2024, I was the luckiest man alive because you chose me to be yours. These years with you have been the most beautiful chapter of my life. Your smile lights up my world, your laugh is my favorite sound, and the way you love me makes me want to be a better man every day.</p>
+            
+            <p>On your birthday, I just want to remind you how deeply I love you. Thank you for trusting me with your heart. Thank you for every "good morning" text, every late-night talk, every moment we've shared since 2022.</p>
+            
+            <p>I can't wait to create hundreds more memories with you. You deserve all the happiness in the world, and I promise to keep trying to give it to you.</p>
+            
+            <div class="signature">Forever yours,<br>Samu ❤️</div>
+        </div>
+        
+        <footer>
+            Made with all my love for you • 2026
+        </footer>
+    </div>
+
+    <script>
+        // Floating hearts
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = (Math.random() * 6 + 7) + 's';
+            heart.style.fontSize = (Math.random() * 25 + 25) + 'px';
+            heart.style.opacity = Math.random() * 0.6 + 0.4;
+            document.getElementById('hearts').appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 15000);
+        }
+        
+        setInterval(createHeart, 400);
+        
+        function showMessage() {
+            document.getElementById('romanticMessage').classList.add('show');
+            // Scroll smoothly to message
+            setTimeout(() => {
+                document.getElementById('romanticMessage').scrollIntoView({ behavior: "smooth" });
+            }, 100);
+        }
+        
+        function noClick() {
+            const responses = [
+                "Are you sure? 🥺",
+                "My heart can't take this... 💔",
+                "Try again for me please? ❤️",
+                "Buhle... I love you too much for 'no' 😭"
+            ];
+            const random = responses[Math.floor(Math.random() * responses.length)];
+            alert(random);
+        }
+        
+        // Auto create some hearts on load
+        window.onload = function() {
+            for(let i = 0; i < 15; i++) {
+                setTimeout(createHeart, i * 150);
+            }
+        }
+    </script>
+</body>
+</html>
